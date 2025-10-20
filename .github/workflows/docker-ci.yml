@@ -29,3 +29,4 @@ jobs:
           context: ./kaiburr-backend
           push: true
           tags: ${{ secrets.DOCKER_USERNAME }}/kaiburr-backend:latest
+
